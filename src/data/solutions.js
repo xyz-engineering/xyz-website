@@ -6,12 +6,12 @@ export const solutions = [
     short:
       "One system of record for finance, inventory, procurement and HR — replacing the spreadsheet sprawl that grows with every new department.",
     long:
-      "Most companies run on a patchwork of spreadsheets, legacy tools and tribal knowledge. We build ERP platforms shaped around how your teams actually work: finance closes the books in days, not weeks; operations sees stock levels in real time; procurement stops chasing approvals over email.",
+      "Most companies run on a patchwork of spreadsheets, legacy tools and tribal knowledge. We build ERP platforms shaped around how Ethiopian businesses actually operate: finance closes the books in days, not weeks; operations sees stock levels across branches in real time; procurement stops chasing approvals over email — with the Ethiopian calendar and fiscal year handled natively, not as an afterthought.",
     capabilities: [
-      "General ledger, AP/AR and multi-entity financial consolidation",
+      "General ledger, AP/AR and multi-entity consolidation in birr and foreign currency",
+      "Ethiopian and Gregorian calendars side by side, with the Hamle–Sene fiscal year built in",
       "Inventory, warehousing and procurement with approval workflows",
-      "HR, payroll and role-based access built in from day one",
-      "Dashboards and period-close reporting your auditors will accept",
+      "Payroll with Ethiopian income tax and pension rules, plus reporting your auditors and the Ministry of Revenues will accept",
     ],
   },
   {
@@ -21,12 +21,12 @@ export const solutions = [
     short:
       "The full lending pipeline — application, KYC, credit decisioning, approval and disbursal — in one auditable flow.",
     long:
-      "Lending is a workflow problem wearing a risk problem's clothes. Our loan origination systems take a borrower from first application to disbursal with every decision logged, every document versioned, and credit scoring — rules-based or ML-driven — wired directly into underwriting.",
+      "Lending is a workflow problem wearing a risk problem's clothes. Our loan origination systems take a borrower from first application to disbursal with every decision logged, every document versioned, and credit scoring — rules-based or ML-driven — wired directly into underwriting. Built for the way Ethiopian banks and MFIs lend, and for the directives the NBE examines against.",
     capabilities: [
-      "Digital application intake with document collection and KYC/AML checks",
+      "Digital intake with document collection, KYC/AML checks and Fayda national ID verification",
       "Configurable credit scoring: rule engines or ML models with full explainability",
-      "Maker-checker approval chains matched to your credit policy",
-      "Disbursal, core-banking integration and a complete audit trail",
+      "Maker-checker approval chains matched to your credit policy and NBE directives",
+      "Disbursal, core-banking integration (T24, Flexcube and others) and a complete audit trail",
     ],
   },
   {
@@ -36,10 +36,10 @@ export const solutions = [
     short:
       "Collections, disbursements and the unglamorous work of making the numbers match — automatically.",
     long:
-      "Every business that moves money spends too many hours proving it moved correctly. We build payment orchestration and reconciliation engines that match transactions across gateways, banks and ledgers, and surface only the exceptions that need a human.",
+      "Every business that moves money spends too many hours proving it moved correctly. We build payment orchestration and reconciliation engines for Ethiopia's rails — Telebirr, CBE Birr, M-PESA, EthSwitch and bank transfers — matching transactions across channels, banks and ledgers, and surfacing only the exceptions that need a human.",
     capabilities: [
-      "Multi-gateway payment orchestration with retry and failover logic",
-      "Automated three-way reconciliation across gateway, bank and ledger",
+      "Orchestration across Telebirr, CBE Birr, M-PESA, EthSwitch and bank channels, with retry and failover logic",
+      "Automated three-way reconciliation across channel, bank statement and ledger",
       "Exception queues with assignment, notes and resolution tracking",
       "Settlement reports and finance-ready exports",
     ],
@@ -55,7 +55,7 @@ export const solutions = [
     capabilities: [
       "Data pipelines from your operational systems into one queryable store",
       "Executive dashboards with drill-down to transaction level",
-      "Scheduled regulatory and board reporting",
+      "Scheduled NBE regulatory returns and board reporting, generated from live data",
       "Anomaly alerts on the metrics that matter",
     ],
   },
@@ -69,7 +69,7 @@ export const solutions = [
       "Sometimes the right answer isn't a new platform — it's making the ones you have cooperate. We design and build the integration layer: APIs, event streams and sync jobs that move data reliably between core banking, CRMs, ERPs and everything in between.",
     capabilities: [
       "REST and event-driven APIs with versioning and documentation",
-      "Core-banking, CRM and third-party service connectors",
+      "Connectors for core banking, Telebirr, EthSwitch, Fayda ID and third-party services",
       "Idempotent sync jobs with monitoring and replay",
       "Legacy system wrappers that buy you time to migrate",
     ],

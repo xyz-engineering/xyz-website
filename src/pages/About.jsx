@@ -6,9 +6,9 @@ export default function About() {
           <p className="eyebrow">About XYZ</p>
           <h1 className="display">A studio for software that has to work</h1>
           <p>
-            We're engineers, designers and former operators who build the
-            systems companies depend on daily — and stay accountable for them
-            after launch.
+            We're engineers, designers and former operators in Addis Ababa who
+            build the systems Ethiopian companies depend on daily — and stay
+            accountable for them after launch.
           </p>
         </div>
       </div>
@@ -38,6 +38,14 @@ export default function About() {
               isn't correct, and where a clean audit trail is a feature, not a
               chore.
             </p>
+            <p className="muted">
+              Building for Ethiopia is a deliberate choice, not a constraint.
+              The market is digitizing fast — Fayda ID, Telebirr, an
+              interoperable national switch — and the institutions carrying
+              that shift deserve software built by people who understand both
+              the NBE rulebook and the branch floor. That's the gap we exist
+              to fill.
+            </p>
           </div>
         </div>
       </section>
@@ -51,7 +59,11 @@ export default function About() {
           <div className="fact-table">
             <div className="fact-row">
               <span className="k">Founded</span>
-              <span>2021, by three engineers who kept getting asked to "fix the system"</span>
+              <span>2021 in Addis Ababa, by three engineers who kept getting asked to "fix the system"</span>
+            </div>
+            <div className="fact-row">
+              <span className="k">Headquarters</span>
+              <span>Addis Ababa, Ethiopia — working in Amharic and English</span>
             </div>
             <div className="fact-row">
               <span className="k">Team</span>
@@ -63,7 +75,7 @@ export default function About() {
             </div>
             <div className="fact-row">
               <span className="k">Clients</span>
-              <span>Banks, lenders, distributors and manufacturers across four markets</span>
+              <span>Banks, microfinance institutions, distributors and manufacturers across Ethiopia</span>
             </div>
             <div className="fact-row">
               <span className="k">Stack</span>

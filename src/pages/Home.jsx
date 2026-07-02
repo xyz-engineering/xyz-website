@@ -9,14 +9,15 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-grid">
           <div>
-            <p className="eyebrow">XYZ · Software engineering studio</p>
+            <p className="eyebrow">XYZ · Software engineering studio · Addis Ababa</p>
             <h1 className="display">
               We build the systems your company <span className="accent">runs on</span>.
             </h1>
             <p className="sub">
-              ERP platforms, loan origination for banks, payments,
-              analytics — designed for your workflows, built by one
-              accountable team, and kept running after launch.
+              ERP platforms, loan origination for banks, payments on
+              Ethiopia&apos;s rails, analytics — designed for your workflows,
+              built by one accountable team in Addis Ababa, and kept running
+              after launch.
             </p>
             <div className="hero-actions">
               <Link to="/contact" className="btn btn-primary">
@@ -86,16 +87,17 @@ export default function Home() {
         <div className="wrap">
           <div className="case-band">
             <div>
-              <p className="eyebrow">Selected work · Regional bank</p>
+              <p className="eyebrow">Selected work · Ethiopian private bank</p>
               <h2>
                 Loan decisions in hours instead of weeks — with a cleaner audit
                 trail than before
               </h2>
               <p>
                 We replaced a paper-and-email lending process with a loan
-                origination system covering intake, KYC, ML-assisted credit
-                scoring and maker-checker approvals. The credit team kept full
-                control of the policy; the system took over the chasing.
+                origination system covering intake, Fayda-verified KYC,
+                ML-assisted credit scoring and maker-checker approvals mapped
+                to NBE directives. The credit team kept full control of the
+                policy; the system took over the chasing.
               </p>
             </div>
             <div className="case-stats">
@@ -134,8 +136,8 @@ export default function Home() {
             <div className="prin">
               <h3>Auditable by default</h3>
               <p>
-                Every decision logged, every change versioned. Regulated
-                industries are our home ground, not an edge case.
+                Every decision logged, every change versioned. NBE-regulated
+                institutions are our home ground, not an edge case.
               </p>
             </div>
             <div className="prin">

@@ -19,12 +19,14 @@ export default function Contact() {
           <h1 className="display">Tell us what should work better</h1>
           <p>
             Describe the workflow, the system, or the spreadsheet that's
-            holding things up. We'll reply within one business day with a
-            short set of questions and a proposed first call.
+            holding things up. We'll reply within one business day — in
+            Amharic or English, whichever you prefer — with a short set of
+            questions and a proposed first call.
           </p>
           <div className="contact-channels">
             <a href="mailto:hello@xyz.example">hello@xyz.example</a>
-            <a href="tel:+10000000000">+1 (000) 000-0000</a>
+            <a href="tel:+251900000000">+251 90 000 0000</a>
+            <span>Bole, Addis Ababa, Ethiopia</span>
           </div>
         </aside>
 
